@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="-128 -128 256 256" role="img" aria-labelledby="name">
+  <title id="name">XIO</title>
+  <rect x="-128" y="-128" width="256" height="256" fill="#fff"/>
+  <g fill="#000">
+    <path d="M-32 -54 H4 L26 -80 H112 L46 0 100 102 87 99 20 0 69.5 -60 H35 L16 -38 H-20 Z"/>
+    <path transform="rotate(180)" d="M-32 -54 H4 L26 -80 H112 L46 0 100 102 87 99 20 0 69.5 -60 H35 L16 -38 H-20 Z"/>
+  </g>
+</svg>
